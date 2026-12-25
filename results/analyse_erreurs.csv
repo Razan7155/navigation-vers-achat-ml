@@ -1,0 +1,5 @@
+groupe,sessions,PageValues,ExitRates,BounceRates,ProductRelated,Durée_produits,Administrative,part_PageValues_nul,part_récurrents
+FN (achat manqué),102,2.999,0.028,0.01,57.294,2227.967,3.716,0.657,0.804
+FP (fausse alerte),158,22.502,0.022,0.007,55.234,2075.222,4.62,0.032,0.924
+VN (non-achat correct),1901,0.367,0.047,0.025,25.994,971.836,1.918,0.958,0.87
+VP (achat détecté),280,35.724,0.017,0.003,48.893,1931.749,3.275,0.018,0.725
