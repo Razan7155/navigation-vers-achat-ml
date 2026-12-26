@@ -1,0 +1,145 @@
+{
+  "n_sessions": 12205,
+  "base_rate": 0.15632937320770177,
+  "variants": {
+    "model_full": {
+      "threshold": 0.6804562536366059,
+      "test_pr_auc": 0.7532948994036762,
+      "test_roc_auc": 0.9361187889205608,
+      "test_f1": 0.6829268292682927,
+      "test_recall": 0.7329842931937173,
+      "test_precision": 0.639269406392694
+    },
+    "model_no_pv": {
+      "threshold": 0.5984193947840067,
+      "test_pr_auc": 0.3586920590787836,
+      "test_roc_auc": 0.7818586006016238,
+      "test_f1": 0.4278704612365064,
+      "test_recall": 0.5706806282722513,
+      "test_precision": 0.34222919937205654
+    }
+  },
+  "segments": [
+    {
+      "name": "Visiteurs de passage",
+      "share": 0.06988938959442852,
+      "conversion": 0.004689331770222743
+    },
+    {
+      "name": "Navigateurs standards",
+      "share": 0.7411716509627202,
+      "conversion": 0.14934777802343577
+    },
+    {
+      "name": "Explorateurs engagés",
+      "share": 0.1889389594428513,
+      "conversion": 0.23980919340849957
+    }
+  ],
+  "defaults": {
+    "Administrative": 1.0,
+    "Administrative_Duration": 9.0,
+    "Informational": 0.0,
+    "Informational_Duration": 0.0,
+    "ProductRelated": 18.0,
+    "ProductRelated_Duration": 608.9428571,
+    "BounceRates": 0.002898551,
+    "ExitRates": 0.025,
+    "PageValues": 0.0,
+    "SpecialDay": 0.0,
+    "OperatingSystems": 2.0,
+    "Browser": 2.0,
+    "Region": 3.0,
+    "TrafficType": 2.0,
+    "Weekend": 0.0
+  },
+  "choices": {
+    "Month": [
+      "Aug",
+      "Dec",
+      "Feb",
+      "Jul",
+      "June",
+      "Mar",
+      "May",
+      "Nov",
+      "Oct",
+      "Sep"
+    ],
+    "OperatingSystems": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "Browser": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "Region": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "TrafficType": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "VisitorType": [
+      "New_Visitor",
+      "Other",
+      "Returning_Visitor"
+    ]
+  },
+  "maxima": {
+    "Administrative": 16.0,
+    "Administrative_Duration": 1178.4679999999971,
+    "Informational": 7.0,
+    "Informational_Duration": 1005.3919999999998,
+    "ProductRelated": 281.97999999999956,
+    "ProductRelated_Duration": 11246.030647999998,
+    "PageValues": 111.2359821239994,
+    "BounceRates": 0.2,
+    "ExitRates": 0.2,
+    "SpecialDay": 1.0
+  }
+}
